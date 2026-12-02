@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Headroom Case Study - Malli</title>
+<meta name="description" content="How research, a study-first concept, and the Glass Sanctuary design system shaped Headroom, a support layer for competitive-exam students.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/style.css">
+<link rel="stylesheet" href="styles/case-study.css">
+<link rel="stylesheet" href="styles/headroom.css">
+</head>
+<body class="case-study case-study--headroom">
+<header class="nav case-nav">
+  <a href="index.html#top" class="nav__logo">Malli<span>.</span></a>
+  <a class="case-nav__back" href="index.html#work">← Back to selected work</a>
+</header>
+
+<main>
+  <section class="case-hero headroom-hero">
+    <div class="case-hero__copy">
+      <p class="eyebrow">EdTech · Research + Product Design</p>
+      <h1>Headroom</h1>
+      <p class="headroom-hero__statement">A study companion for exam pressure, shaped around how students actually study.</p>
+      <p class="case-hero__intro">Over eight weeks, I led UX with our 10-person team—from student and parent research to an interactive prototype we tested together.</p>
+      <a class="btn btn--primary" href="#research">Explore the case study <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="case-hero__image case-hero__image--headroom headroom-hero__image">
+        <picture>
+          <source srcset="assets/images/headroom/headroom.webp" type="image/webp">
+          <img src="assets/images/headroom/headroom.png" alt="Headroom study companion app shown on two smartphones" fetchpriority="high">
+        </picture>
+        <figcaption>Study planning with support close at hand.</figcaption>
+    </figure>
+  </section>
+
+  <section class="case-overview headroom-overview" aria-label="Project overview">
+    <div><p class="mono">My role</p><p>Lead UX</p></div>
+    <div><p class="mono">Team</p><p>10 people</p></div>
+    <div><p class="mono">Timeline</p><p>8 weeks</p></div>
+    <div><p class="mono">What we made</p><p>Research · UX · Prototype · Testing</p></div>
+  </section>
+
+  <section class="case-section headroom-section" id="research">
+    <div class="case-section__heading">
+      <p class="eyebrow">01 · Research</p>
+      <h2>Students needed more than another study plan.</h2>
+    </div>
+    <div class="case-section__body">
+      <p>We spoke with students and parents, reviewed existing research, and looked at study and wellbeing tools. It brought our focus to younger exam aspirants—and to the pressure that can build when they feel alone or fall behind.</p>
+      <figure class="headroom-research-board">
+        <picture>
+          <source srcset="assets/images/headroom/research_headroom.webp" type="image/webp">
+          <img src="assets/images/headroom/research_headroom.jpeg" alt="Headroom research board showing primary research synthesis and a competitive research matrix" loading="lazy" decoding="async" fetchpriority="low">
+        </picture>
+        <figcaption>
+          <span>Our primary and secondary research, brought together</span>
+          <span class="headroom-image-hint">Hover to inspect</span>
+        </figcaption>
+      </figure>
+      <div class="headroom-research-grid">
+        <article class="headroom-research-card">
+          <p class="mono">Primary research</p>
+          <strong>Students and parents</strong>
+          <p>What they shared shaped where we focused.</p>
+        </article>
+        <article class="headroom-research-card">
+          <p class="mono">Secondary research</p>
+          <strong>Study and support tools</strong>
+          <p>We looked at what existing products made easy—and what they missed.</p>
+        </article>
+      </div>
+
+      <div class="headroom-insights">
+        <p class="mono">What stayed with us</p>
+        <ul>
+          <li><button class="headroom-insight-note" type="button" data-sticky-note aria-pressed="false"><strong>Hard moments came late</strong><span>Students often faced them on their own.</span></button></li>
+          <li><button class="headroom-insight-note" type="button" data-sticky-note aria-pressed="false"><strong>Scores were hard to sit with</strong><span>Comparisons could arrive before students had time to process.</span></button></li>
+          <li><button class="headroom-insight-note" type="button" data-sticky-note aria-pressed="false"><strong>One missed day could derail the plan</strong><span>A strict schedule made it harder to start again.</span></button></li>
+          <li><button class="headroom-insight-note" type="button" data-sticky-note aria-pressed="false"><strong>Study support felt easier to approach</strong><span>Students preferred it to a mental-health label.</span></button></li>
+        </ul>
+      </div>
+
+      <a class="headroom-text-link" href="https://www.figma.com/board/ZTZ3QDs0jjNj9oM6H3CSIi/Hackathon-8.0_Team-4?node-id=0-1&amp;t=BGnzFMFSDFkmw7IO-1" target="_blank" rel="noopener">Open the FigJam working board <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section class="case-section case-section--tinted headroom-section headroom-synthesis">
+    <div class="case-section__heading">
+      <p class="eyebrow">02 · Synthesis &amp; ideation</p>
+      <h2>We chose a study companion, with support built in.</h2>
+    </div>
+    <div class="case-section__body">
+      <div class="headroom-persona">
+        <div class="headroom-persona__profile">
+          <p class="mono">A student we designed for</p>
+          <svg class="headroom-persona__portrait" viewBox="0 0 180 190" role="img" aria-label="Illustration representing Arjun, a student persona shaped by research" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 190v-91a72 72 0 0 1 144 0v91Z" fill="#E8E3F2"/>
+            <circle cx="90" cy="84" r="31" fill="#F8D8CB"/>
+            <path d="M59 79c-2-22 8-39 25-44 19-6 39 5 45 24 2 7 2 16 0 24-7-5-12-13-15-22-12 11-29 17-54 18Z" fill="#2A1F3A"/>
+            <path d="M47 190c4-37 20-58 43-58s40 21 44 58Z" fill="#5B4772"/>
+            <path d="M75 132c3 9 8 14 15 14s12-5 15-14" fill="none" stroke="#F8D8CB" stroke-width="8" stroke-linecap="round"/>
+          </svg>
+          <p class="headroom-persona__name">Arjun</p>
+          <p class="headroom-persona__cohort">17-year-old NEET aspirant</p>
+        </div>
+        <div class="headroom-persona__story">
+          <h3>He’s focused on the goal, but carrying the pressure.</h3>
+          <p>Arjun brings together patterns we heard: a disciplined student looking for private, practical support—not another pep talk.</p>
+        </div>
+        <div class="headroom-persona__need">
+          <p class="mono">What could help</p>
+          <p>A way to reset and return to studying without guilt.</p>
+        </div>
+      </div>
+
+      <div class="headroom-ideation">
+        <div class="headroom-ideation__intro">
+          <p class="mono">Team ideation</p>
+          <h3>We started with many ideas.<br>Then found our direction.</h3>
+          <a class="headroom-text-link" href="https://www.figma.com/board/ZTZ3QDs0jjNj9oM6H3CSIi/Hackathon-8.0_Team-4?node-id=0-1&amp;t=BGnzFMFSDFkmw7IO-1" target="_blank" rel="noopener">Explore our FigJam board <span aria-hidden="true">↗</span></a>
+        </div>
+        <ol class="headroom-ideation__sequence" aria-label="28 ideas grouped into 6 themes to shape one product direction">
+          <li><strong>28</strong><span>ideas</span></li>
+          <li><strong>6</strong><span>themes</span></li>
+          <li><strong>1</strong><span>direction</span></li>
+        </ol>
+        <p class="headroom-ideation__summary">We grouped ideas around How Might We questions and chose to bring everyday study tools and emotional support into the same experience.</p>
+      </div>
+
+      <div class="headroom-product-model">
+        <p class="mono">What we took forward</p>
+        <ul class="headroom-direction-notes">
+          <li><button type="button" data-sticky-note aria-pressed="false"><strong>Study tools</strong><span>Planner · Study mode · Tracker</span></button></li>
+          <li><button type="button" data-sticky-note aria-pressed="false"><strong>Support in the flow</strong><span>Ask AI · Buddy · Vent · Burnout Reset</span></button></li>
+          <li><button type="button" data-sticky-note aria-pressed="false"><strong>A clear safeguard</strong><span>Emergency support always free</span></button></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section headroom-section">
+    <div class="case-section__heading">
+      <p class="eyebrow">03 · Visual direction</p>
+      <h2>We wanted Headroom to feel calm, not clinical.</h2>
+    </div>
+    <div class="case-section__body">
+      <p>We called the visual direction <em>Glass Sanctuary</em>: soft gradients, frosted cards, rounded shapes, and coral actions to make a high-pressure product feel gentler.</p>
+      <div class="headroom-brand-notes">
+        <div class="headroom-palette" aria-label="Headroom brand palette">
+          <div><span style="--swatch:#FF8870"></span><strong>Coral</strong><code>#FF8870</code></div>
+          <div><span style="--swatch:#2A1F3A"></span><strong>Aubergine</strong><code>#2A1F3A</code></div>
+          <div><span style="--swatch:#F8D8CB"></span><strong>Peach</strong><code>#F8D8CB</code></div>
+          <div><span style="--swatch:#E8E3F2"></span><strong>Lavender</strong><code>#E8E3F2</code></div>
+        </div>
+        <p><span class="mono">Product type</span><br>Nohemi for display · Satoshi for utility</p>
+        <p><span class="mono">Brand mark</span><br>The Floating Dot: a small pause above the pressure.</p>
+      </div>
+
+      <details class="case-document">
+        <summary class="case-document__summary">
+          <span class="case-document__title">
+            <span class="mono">Project document</span>
+            <span class="case-document__name">Headroom visual design direction</span>
+            <span class="case-document__hint">Colour, typography, components, and rationale · open here</span>
+          </span>
+          <span class="case-document__toggle" aria-hidden="true">+</span>
+        </summary>
+        <div class="case-document__content">
+          <iframe
+            class="case-document__viewer"
+            data-src="assets/documents/headroom/Visual_Design_Justification_optimized.pdf#view=FitH"
+            title="Embedded Headroom visual design direction document"
+          ></iframe>
+          <p class="case-document__fallback">If the document does not appear here, <a href="assets/documents/headroom/Visual_Design_Justification_optimized.pdf" target="_blank" rel="noopener">open the Headroom visual design PDF</a>.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="case-section case-section--tinted headroom-section">
+    <div class="case-section__heading">
+      <p class="eyebrow">04 · Prototype &amp; test</p>
+      <h2>We took five key flows from wireframes to a working prototype.</h2>
+    </div>
+    <div class="case-section__body">
+      <p>We connected five flows in Figma, then built an HTML prototype to try Ask AI and Buddy conversations. We refined the AI prompts over seven rounds.</p>
+      <div class="headroom-journey">
+        <div class="headroom-journey__heading">
+          <p class="mono">The moment we designed around</p>
+          <p>Pressure builds. Support helps him return.</p>
+        </div>
+        <ol aria-label="Student journey from pressure to recovery">
+          <li><span>01</span><strong>Pressure builds</strong></li>
+          <li><span>02</span><strong>A setback lands</strong></li>
+          <li><span>03</span><strong>Existing support misses the moment</strong></li>
+          <li><span>04</span><strong>Take a breath</strong></li>
+          <li><span>05</span><strong>Find a way back to study</strong></li>
+        </ol>
+      </div>
+      <figure class="headroom-flow-figure">
+        <img src="assets/images/headroom/prototype-flow.jpeg" alt="Headroom prototype flow map showing connected screens and the progression from early flows to a working implementation" loading="lazy" decoding="async">
+        <figcaption>How the five prototype flows connect.</figcaption>
+      </figure>
+      <div class="headroom-reset-showcase">
+        <div class="headroom-reset-showcase__heading">
+          <p class="mono">Burnout Reset · Prototype screens</p>
+          <h3>Recognize the signal, then make the day lighter.</h3>
+        </div>
+        <div class="headroom-reset-showcase__grid">
+          <figure>
+            <img src="assets/images/headroom/headroom-reset-offer.png" alt="Burnout Reset screen noticing Arjun's late nights, venting, and shorter focus sessions before offering a reset day" loading="lazy" decoding="async">
+            <figcaption>
+              <span>01</span>
+              <strong>Spot the pattern</strong>
+              <p>Offer a reset day when study pressure starts to build.</p>
+            </figcaption>
+          </figure>
+          <figure>
+            <img src="assets/images/headroom/headroom-reset-plan.png" alt="A lighter reset-day plan for Arjun with a breathing break, a walk, and an easier study task" loading="lazy" decoding="async">
+            <figcaption>
+              <span>02</span>
+              <strong>Start with small resets</strong>
+              <p>Make it easier to pause, recover, and return to studying.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="headroom-prototype-links" aria-label="Headroom prototype resources">
+        <a href="https://www.figma.com/design/vzzPcsVOsXL9cizrpbvGos/Hackathon-8.0_Team-4?node-id=1477-1852&amp;t=dGemKbAnZOFQwzLJ-1" target="_blank" rel="noopener">Figma design file <span aria-hidden="true">↗</span></a>
+        <a href="https://www.figma.com/proto/vzzPcsVOsXL9cizrpbvGos/Hackathon-8.0_Team-4?node-id=1477-1882&amp;t=7hRkTXKRhT9iDPKT-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=1477%3A1852&amp;starting-point-node-id=1477%3A1882" target="_blank" rel="noopener">Interactive prototype <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="headroom-test-results">
+        <div class="headroom-test-results__intro">
+          <p class="mono">Maze usability study · 6 tasks</p>
+          <p><strong>10 participants</strong> completed six tasks; we also recorded 5–6 mid-test drop-offs.</p>
+        </div>
+        <div class="headroom-result-grid">
+          <article><strong>94%</strong><span>Onboarding + Home task completion</span></article>
+          <article><strong>31.6%</strong><span>Onboarding misclick rate</span></article>
+          <article><strong>89%</strong><span>Ask AI task completion</span></article>
+          <article><strong>100%</strong><span>Burnout Reset task completion</span></article>
+        </div>
+        <p class="headroom-result-note">These are prototype task results, not long-term outcomes. Onboarding received an ease rating of 3.5/5.</p>
+      </div>
+
+      <div class="headroom-iterations">
+        <p class="mono">What we fixed after testing</p>
+        <ul>
+          <li>Confirmed the subject before a study session.</li>
+          <li>Added a first-use label to the Ask AI button.</li>
+          <li>Cut the home tour from eight cards to five.</li>
+          <li>Fixed JEE profiles defaulting to Biology.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section headroom-section headroom-reflection">
+    <div class="case-section__heading">
+      <p class="eyebrow">05 · What we learned</p>
+      <h2>What worked, what changed, and what I’d test next.</h2>
+    </div>
+    <div class="case-section__body">
+      <div class="headroom-takeaways">
+        <article><button class="headroom-takeaway-note" type="button" data-sticky-note aria-pressed="false"><span>What worked</span><p>We turned student research into a study-first idea and tested its key flows.</p></button></article>
+        <article><button class="headroom-takeaway-note" type="button" data-sticky-note aria-pressed="false"><span>What changed</span><p>Testing showed us where people got stuck. We made those steps clearer.</p></button></article>
+        <article><button class="headroom-takeaway-note" type="button" data-sticky-note aria-pressed="false"><span>What’s next</span><p>We’d test Buddy, Vent, and Tracker in students’ everyday routines.</p></button></article>
+      </div>
+      <p class="headroom-reflection__note">My biggest takeaway: test assumptions early, then decide what to change with the team—not from guesswork.</p>
+    </div>
+  </section>
+
+  <section class="headroom-board-cta">
+    <p class="eyebrow">Explore the source work</p>
+    <h2>Want to see how we got there?</h2>
+    <div class="headroom-prototype-links">
+      <a href="https://www.figma.com/board/ZTZ3QDs0jjNj9oM6H3CSIi/Hackathon-8.0_Team-4?node-id=0-1&amp;t=BGnzFMFSDFkmw7IO-1" target="_blank" rel="noopener">FigJam working board <span aria-hidden="true">↗</span></a>
+      <a href="https://www.figma.com/design/vzzPcsVOsXL9cizrpbvGos/Hackathon-8.0_Team-4?node-id=1477-1852&amp;t=dGemKbAnZOFQwzLJ-1" target="_blank" rel="noopener">Figma design file <span aria-hidden="true">↗</span></a>
+      <a href="https://www.figma.com/proto/vzzPcsVOsXL9cizrpbvGos/Hackathon-8.0_Team-4?node-id=1477-1882&amp;t=7hRkTXKRhT9iDPKT-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=1477%3A1852&amp;starting-point-node-id=1477%3A1882" target="_blank" rel="noopener">Interactive prototype <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <nav class="case-next" aria-label="More case studies">
+    <a href="paynora.html">← Previous: PayNora</a>
+    <a href="index.html#work">All selected work <span aria-hidden="true">→</span></a>
+  </nav>
+</main>
+<script src="scripts/case-study.js" defer></script>
+</body>
+</html>

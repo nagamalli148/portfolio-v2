@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PayNora Case Study - Malli</title>
+<meta name="description" content="How research and inclusive design shaped PayNora, a practice-first payments app concept for older adults.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/style.css">
+<link rel="stylesheet" href="styles/case-study.css">
+<link rel="stylesheet" href="styles/paynora.css">
+</head>
+<body class="case-study case-study--paynora">
+<header class="nav case-nav">
+  <a href="index.html#top" class="nav__logo">Malli<span>.</span></a>
+  <a class="case-nav__back" href="index.html#work">← Back to selected work</a>
+</header>
+
+<main>
+  <section class="case-hero paynora-hero">
+    <div class="case-hero__copy">
+      <p class="eyebrow">Fintech · Research + Product Design</p>
+      <h1>PayNora</h1>
+      <p class="paynora-hero__statement">Making digital payments feel safer for older adults.</p>
+      <p class="case-hero__intro">Over two months, our team designed a payment app concept to help older adults practise safely and pay with confidence.</p>
+      <a class="btn btn--primary" href="#research">Explore the case study <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="case-hero__image case-hero__image--paynora paynora-hero__image">
+      <picture>
+        <source srcset="assets/images/paynora/paynora.webp" type="image/webp">
+        <img src="assets/images/paynora/paynora.png" alt="PayNora mobile app concept showing a clear home screen and an option to practise payments" fetchpriority="high">
+      </picture>
+      <figcaption>Practice Mode lets people try the flow before using real money.</figcaption>
+    </figure>
+  </section>
+
+  <section class="case-overview paynora-overview" aria-label="Project overview">
+    <div><p class="mono">Audience</p><p>Older adults building confidence with digital payments</p></div>
+    <div><p class="mono">Challenge</p><p>A payment can feel hard to undo</p></div>
+    <div><p class="mono">Project</p><p>Two-month team project, from research to prototype</p></div>
+    <div><p class="mono">Design anchors</p><p>Senior Mode · Practice · Caregiver control</p></div>
+  </section>
+
+  <section class="case-section paynora-section" id="research">
+    <div class="case-section__heading">
+      <p class="eyebrow">01 · Research</p>
+      <h2>The hardest part wasn’t pressing Pay. It was trusting what happened next.</h2>
+    </div>
+    <div class="case-section__body">
+      <p>We paired secondary research with six interviews with adults aged 55–72 and observed payments at home and at a shop. The concern wasn’t just using the technology; it was making a mistake that felt hard to undo. People wanted reassurance without giving up independence.</p>
+
+      <figure class="paynora-research-board">
+        <picture>
+          <source srcset="assets/images/paynora/research-board.webp" type="image/webp">
+          <img src="assets/images/paynora/research-board.jpeg" alt="PayNora FigJam research board with primary interviews, secondary research, and synthesis notes" loading="lazy" decoding="async" fetchpriority="low">
+        </picture>
+        <figcaption>
+          <span>Interview and desk research, brought together</span>
+          <span class="paynora-image-hint">Hover to inspect</span>
+        </figcaption>
+      </figure>
+
+      <div class="paynora-insights">
+        <p class="mono">What we heard and noticed</p>
+        <ul>
+          <li><button class="paynora-insight-note" type="button" data-sticky-note aria-pressed="false"><strong>Mistakes felt hard to undo</strong><span>Uncertainty made people pause before sending money.</span></button></li>
+          <li><button class="paynora-insight-note" type="button" data-sticky-note aria-pressed="false"><strong>Too many choices got in the way</strong><span>People weren’t sure where to begin.</span></button></li>
+          <li><button class="paynora-insight-note" type="button" data-sticky-note aria-pressed="false"><strong>Help, without taking over</strong><span>People wanted to handle everyday payments themselves.</span></button></li>
+        </ul>
+      </div>
+
+      <div class="paynora-question">
+        <p class="mono">The question we worked around</p>
+        <p>How might we help older adults feel sure about a payment without taking away their independence?</p>
+      </div>
+
+      <a class="paynora-text-link" href="https://www.figma.com/board/XGbj3h1HjS7xycSHDnjA8f/Mars?node-id=0-1&amp;t=h24ShCx1prnRynMw-1" target="_blank" rel="noopener">Open the PayNora FigJam board <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section class="case-section case-section--tinted paynora-section paynora-synthesis">
+    <div class="case-section__heading">
+      <p class="eyebrow">02 · Synthesis &amp; ideation</p>
+      <h2>We began designing for confidence, not just fewer steps.</h2>
+    </div>
+    <div class="case-section__body">
+      <p class="paynora-synthesis-context">People wanted to pay independently, but feared getting an important step wrong. We prioritized clearer choices and spacing, then developed Senior Mode and Practice Mode. Fraud alerts and caregiver support remained ideas to evaluate.</p>
+
+      <div class="paynora-persona">
+        <div class="paynora-persona__profile">
+          <p class="mono">The person in our scenario</p>
+          <svg class="paynora-persona__portrait" viewBox="0 0 180 190" role="img" aria-label="Illustration representing an older adult who wants to manage payments independently" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 190v-91a72 72 0 0 1 144 0v91Z" fill="#E8EEFF"/>
+            <circle cx="90" cy="83" r="32" fill="#E7B995"/>
+            <path d="M58 78c1-25 15-41 33-41 21 0 34 15 34 43-9-5-16-13-20-24-11 13-27 21-47 22Z" fill="#727988"/>
+            <circle cx="79" cy="84" r="10" fill="none" stroke="#374151" stroke-width="2.5"/>
+            <circle cx="101" cy="84" r="10" fill="none" stroke="#374151" stroke-width="2.5"/>
+            <path d="M89 84h2M73 105c4 2 7 2 10 0M97 105c4 2 7 2 10 0" fill="none" stroke="#B77E63" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M45 190c4-37 21-58 45-58s41 21 45 58Z" fill="#4472E9"/>
+            <path d="M75 132c3 9 8 14 15 14s12-5 15-14" fill="none" stroke="#E7B995" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="143" cy="32" r="8" fill="#0F843E"/>
+          </svg>
+          <p class="paynora-persona__name">A shopkeeper paying a supplier</p>
+          <p class="paynora-persona__detail">A 65-year-old shop owner making a business payment.</p>
+        </div>
+        <div class="paynora-persona__story">
+          <p class="mono">The moment we designed around</p>
+          <h3>A supplier payment shouldn’t mean asking someone else to take over.</h3>
+          <p>We designed around a shop owner paying a supplier—a familiar task she wanted to complete herself.</p>
+        </div>
+        <div class="paynora-persona__need">
+          <p class="mono">What we wanted to make possible</p>
+          <p>Safe practice, clear payment steps, and support for larger amounts.</p>
+        </div>
+      </div>
+
+      <div class="paynora-principles">
+        <p class="mono">Three decisions we carried into the design</p>
+        <ul>
+          <li><button class="paynora-feature-note" type="button" data-sticky-note aria-pressed="false"><span class="paynora-feature-note__content"><strong>Senior Mode</strong><span>Fewer choices make the first action easier to find.</span></span></button></li>
+          <li><button class="paynora-feature-note" type="button" data-sticky-note aria-pressed="false"><span class="paynora-feature-note__content"><strong>Practice Mode</strong><span>Rehearse a payment before using real money.</span></span></button></li>
+          <li><button class="paynora-feature-note" type="button" data-sticky-note aria-pressed="false"><span class="paynora-feature-note__content"><strong>Caregiver control</strong><span>Extra support for larger payments; still needs testing.</span></span></button></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section paynora-section">
+    <div class="case-section__heading">
+      <p class="eyebrow">03 · Visual direction</p>
+      <h2>We kept the interface calm and made important details easier to scan.</h2>
+    </div>
+    <div class="case-section__body">
+      <p>We used blue for main actions, familiar status colours, readable type, and consistent spacing to keep screens clear without feeling clinical.</p>
+
+      <div class="paynora-system">
+        <div class="paynora-palette">
+          <p class="mono">Colours for actions and feedback</p>
+          <ul aria-label="PayNora design system colour palette">
+            <li><span style="--swatch:#4472E9"></span><strong>Primary blue</strong><code>#4472E9</code></li>
+            <li><span style="--swatch:#111827"></span><strong>Neutral dark</strong><code>#111827</code></li>
+            <li><span style="--swatch:#0F843E"></span><strong>Success</strong><code>#0F843E</code></li>
+            <li><span style="--swatch:#D64545"></span><strong>Alert</strong><code>#D64545</code></li>
+            <li><span style="--swatch:#AF7419"></span><strong>Warning</strong><code>#AF7419</code></li>
+            <li><span style="--swatch:#F3F4F6"></span><strong>Light gray</strong><code>#F3F4F6</code></li>
+          </ul>
+        </div>
+        <div class="paynora-type">
+          <p class="mono">Type we chose for clear reading</p>
+          <p class="paynora-type__sample">Aa <span>Inter</span></p>
+          <p>16px body text, clear type sizes, readable labels.</p>
+        </div>
+      </div>
+
+      <div class="paynora-access">
+        <p class="mono">Details we designed for everyday use</p>
+        <ul>
+          <li><strong>44px</strong><span>minimum tap target</span></li>
+          <li><strong>8pt</strong><span>spacing scale</span></li>
+          <li><strong>4.5:1</strong><span>contrast target</span></li>
+          <li><strong>Plain labels</strong><span>actions say what happens</span></li>
+        </ul>
+      </div>
+
+      <div class="paynora-links">
+        <a class="paynora-text-link" href="https://www.figma.com/board/XGbj3h1HjS7xycSHDnjA8f/Mars?node-id=0-1&amp;t=h24ShCx1prnRynMw-1" target="_blank" rel="noopener">Explore the FigJam board <span aria-hidden="true">↗</span></a>
+      </div>
+      <details class="case-document">
+        <summary class="case-document__summary">
+          <span class="case-document__title">
+            <span class="mono">Project document</span>
+            <span class="case-document__name">PayNora visual design system</span>
+            <span class="case-document__hint">Colour, typography, components, and accessibility · open here</span>
+          </span>
+          <span class="case-document__toggle" aria-hidden="true">+</span>
+        </summary>
+        <div class="case-document__content">
+          <iframe
+            class="case-document__viewer"
+            data-src="assets/documents/paynora/Visual_Design_Justification_optimized.pdf#view=FitH"
+            title="Embedded PayNora visual design system document"
+          ></iframe>
+          <p class="case-document__fallback">If the document does not appear here, <a href="assets/documents/paynora/Visual_Design_Justification_optimized.pdf" target="_blank" rel="noopener">open the PayNora visual design PDF</a>.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="case-section case-section--tinted paynora-section">
+    <div class="case-section__heading">
+      <p class="eyebrow">04 · The experience</p>
+      <h2>We built in a pause before money changed hands.</h2>
+    </div>
+    <div class="case-section__body">
+      <ol class="paynora-experience">
+        <li><span>Home</span><p>Familiar actions first; Practice Mode easy to find.</p></li>
+        <li><span>Practice</span><p>A clear, no-money simulation.</p></li>
+        <li><span>Payment</span><p>Recipient and amount easy to check.</p></li>
+        <li><span>Safety check</span><p>Caregiver approval for larger payments; everyday payments stay independent.</p></li>
+        <li><span>Confirmation</span><p>A clear result and next step.</p></li>
+      </ol>
+      <p class="paynora-experience__note">We also explored language support, voice assistance, trusted contacts, and fraud alerts; each needs further research.</p>
+
+      <div class="paynora-mockup-gallery paynora-mockup-gallery--prototype">
+        <p class="mono">Main screens from the high-fidelity prototype</p>
+        <div class="paynora-mockup-gallery__grid">
+          <figure>
+            <img src="assets/images/paynora/paynora-prototype-senior.webp" alt="PayNora Senior Mode home screen with large, clearly labelled payment actions and an entry to Practice Mode" loading="lazy" decoding="async">
+            <figcaption><span class="mono">High-fidelity screen</span><strong>Senior Mode home</strong></figcaption>
+          </figure>
+          <figure>
+            <img src="assets/images/paynora/paynora-prototype-practice-detail.png" alt="PayNora Practice and Learning screen with a no-real-money notice, practice session, and safety resources" loading="lazy" decoding="async">
+            <figcaption><span class="mono">High-fidelity screen</span><strong>Practice and learning</strong></figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="paynora-testing">
+        <p class="mono">Prototype testing, then iteration</p>
+        <p class="paynora-testing__intro">Testing showed strong Easy Mode task success, alongside Practice Mode drop-off and misclicks on closely spaced controls.</p>
+        <ul class="paynora-testing__metrics">
+          <li><button type="button" data-sticky-note aria-pressed="false"><strong>85.7%</strong><span>Completed the Easy Mode task</span></button></li>
+          <li><button type="button" data-sticky-note aria-pressed="false"><strong>66.7%</strong><span>First-time users completed Practice Mode</span></button></li>
+          <li><button type="button" data-sticky-note aria-pressed="false"><strong>61.9%</strong><span>Misclicks on tightly spaced controls</span></button></li>
+          <li><button type="button" data-sticky-note aria-pressed="false"><strong>33.3%</strong><span>Dropped off when the flow felt unfamiliar or risky</span></button></li>
+        </ul>
+        <p class="paynora-testing__caveat">Moderated prototype results, not live use. We increased spacing after the misclicks, but haven’t retested that change.</p>
+
+        <div class="paynora-iteration">
+          <p class="mono">One change we made: making Practice Mode easier to start</p>
+          <ol>
+            <li><strong>Where people got stuck</strong><span>Practice and safety content felt dense together.</span></li>
+            <li><strong>What we changed</strong><span>Separated the content, simplified the cards, clarified where to start.</span></li>
+            <li><strong>What we learned</strong><span>66.7% first-time completion on the revised screen; no before-and-after comparison.</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section paynora-section">
+    <div class="case-section__heading">
+      <p class="eyebrow">05 · What’s next</p>
+      <h2>Testing gave us a first read. There’s still more to learn.</h2>
+    </div>
+    <div class="case-section__body">
+      <p>The prototype gave us an early read, not a picture of everyday use. Next, we’d test whether the changes help people pay independently.</p>
+      <div class="paynora-next">
+        <p class="mono">What we’d test next</p>
+        <ul>
+          <li>Retest the wider spacing and measure whether misclicks go down.</li>
+          <li>See whether someone can practise once, then complete a payment independently.</li>
+          <li>Explore whether caregiver alerts, voice, or language support help without taking control away.</li>
+        </ul>
+      </div>
+      <details class="case-document">
+        <summary class="case-document__summary">
+          <span class="case-document__title">
+            <span class="mono">Project document</span>
+            <span class="case-document__name">PayNora USP &amp; use case</span>
+            <span class="case-document__hint">One-page overview · open here</span>
+          </span>
+          <span class="case-document__toggle" aria-hidden="true">+</span>
+        </summary>
+        <div class="case-document__content">
+          <iframe
+            class="case-document__viewer"
+            data-src="assets/documents/paynora/USP_UseCase_Document_optimized.pdf#view=FitH"
+            title="Embedded PayNora USP and use-case document"
+          ></iframe>
+          <p class="case-document__fallback">If the document does not appear here, <a href="assets/documents/paynora/USP_UseCase_Document_optimized.pdf" target="_blank" rel="noopener">open the PayNora USP and use-case PDF</a>.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <nav class="case-next" aria-label="More case studies">
+    <a href="index.html#work">← All selected work</a>
+    <a href="headroom.html">Next: Headroom <span aria-hidden="true">→</span></a>
+  </nav>
+</main>
+<script src="scripts/case-study.js" defer></script>
+</body>
+</html>
