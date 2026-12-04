@@ -63,7 +63,6 @@ export function ProfileCard({
             fill
             sizes="(min-width: 768px) 33vw, 90vw"
             className={styles.image}
-            priority
           />
           <div className={styles.sheen} aria-hidden="true" />
           <div className={styles.photoScrim} aria-hidden="true" />

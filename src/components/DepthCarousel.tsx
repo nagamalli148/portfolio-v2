@@ -177,6 +177,7 @@ export function DepthCarousel({ items }: DepthCarouselProps) {
                   src={item.src}
                   alt={item.alt}
                   fill
+                  loading="lazy"
                   sizes="(min-width: 1024px) 360px, 72vw"
                   draggable={false}
                   className="object-cover"

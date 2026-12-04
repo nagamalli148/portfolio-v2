@@ -41,6 +41,7 @@ export function FolderPreview({
               src={image}
               alt=""
               fill
+              loading="lazy"
               sizes="(min-width: 768px) 20vw, 36vw"
               className={styles.pageImage}
             />

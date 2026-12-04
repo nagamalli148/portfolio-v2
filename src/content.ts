@@ -356,7 +356,7 @@ export const portfolioContent: PortfolioContent = {
         caseStudy: "/paynora",
       },
       images: [
-        "/images/paynora/paynora.png",
+        "/images/paynora/paynora.webp",
         "/images/paynora/paynora.webp",
         "/images/paynora/paynora-prototype-practice-detail.png",
         "/images/paynora/paynora-prototype-senior.webp",
@@ -381,7 +381,7 @@ export const portfolioContent: PortfolioContent = {
         caseStudy: "/headroom",
       },
       images: [
-        "/images/headroom/headroom.png",
+        "/images/headroom/headroom.webp",
         "/images/headroom/headroom.webp",
         "/images/headroom/headroom-reset-offer.png",
         "/images/headroom/headroom-reset-plan.png",
@@ -540,7 +540,7 @@ export const portfolioContent: PortfolioContent = {
       statement: "Helping older adults feel more confident paying digitally.",
       intro:
         "Over two months, we explored how older adults could feel more at ease with digital payments through practice, clearer steps, and support that leaves them in control.",
-      heroImage: "/images/paynora/paynora.png",
+      heroImage: "/images/paynora/paynora.webp",
       heroImageAlt:
         "PayNora app concept with a home screen and an option to practise payments",
       heroCaption:
@@ -716,7 +716,7 @@ export const portfolioContent: PortfolioContent = {
         "A study companion for students facing exam pressure.",
       intro:
         "Over eight weeks, I led UX with a 10-person team. We spoke with students and parents, shaped the main flows, and tested an interactive prototype together.",
-      heroImage: "/images/headroom/headroom.png",
+      heroImage: "/images/headroom/headroom.webp",
       heroImageAlt:
         "Headroom study companion app shown on two smartphones",
       heroCaption: "Study planning and support in one place.",

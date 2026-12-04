@@ -55,6 +55,7 @@ export function CaseStudyImage({
             src={src}
             alt={alt}
             fill
+            loading="lazy"
             sizes={
               presentation === "phone"
                 ? "(min-width: 640px) 260px, 80vw"
@@ -110,6 +111,7 @@ export function CaseStudyImage({
               src={src}
               alt={alt}
               fill
+              loading="lazy"
               sizes="(min-width: 1024px) 90vw, 100vw"
               className="object-contain"
             />

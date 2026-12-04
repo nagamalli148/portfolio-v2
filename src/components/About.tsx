@@ -5,11 +5,11 @@ import { portfolioContent } from "@/src/content";
 
 const processImages = [
   {
-    src: "/images/portfolio/paper_sketch.png",
+    src: "/images/portfolio/paper_sketch.webp",
     alt: "Hand-drawn interface sketches on paper",
   },
   {
-    src: "/images/portfolio/imagelaptop.png",
+    src: "/images/portfolio/imagelaptop.webp",
     alt: "Design work being created on a laptop",
   },
   {
