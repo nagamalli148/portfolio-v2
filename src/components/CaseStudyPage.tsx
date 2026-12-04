@@ -34,7 +34,7 @@ export function CaseStudyPage({
             href="/#top"
             className="rounded-sm text-lg font-bold tracking-tight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-950 dark:focus-visible:outline-zinc-50"
           >
-            Malli<span className="text-emerald-600">.</span>
+            Malli
           </Link>
           <Link
             href="/#work"
@@ -99,10 +99,10 @@ export function CaseStudyPage({
       </section>
 
       <section
-        aria-label="Project overview"
+        aria-label="Case study overview"
         className="border-y border-zinc-200 px-4 dark:border-zinc-800 sm:px-6 lg:px-8"
       >
-        <dl className="mx-auto grid max-w-6xl gap-px bg-zinc-200 py-px dark:bg-zinc-800 sm:grid-cols-2 lg:grid-cols-4">
+        <dl className="mx-auto grid max-w-6xl gap-px bg-zinc-200 py-px dark:bg-zinc-800 sm:grid-cols-2 lg:grid-cols-3">
           {caseStudy.overview.map((item) => (
             <div
               key={item.label}
@@ -120,7 +120,7 @@ export function CaseStudyPage({
       <CaseStudyChapters
         chapters={caseStudy.sections.map((section, index) => ({
           id: index === 0 ? "research" : `case-section-${index}`,
-          label: section.eyebrow.replace(/^\d+\s*·\s*/, ""),
+          label: section.eyebrow,
         }))}
       />
 
@@ -217,16 +217,13 @@ export function CaseStudyPage({
               ) : null}
 
               {sectionIndex === 4 && caseStudy.nextSteps ? (
-                <ul className="mt-8 space-y-3">
+                <ul className="mt-8 space-y-3 border-l border-emerald-500/60 pl-4">
                   {caseStudy.nextSteps.map((step) => (
                     <li
                       key={step}
-                      className="flex gap-3 leading-7 text-zinc-600 dark:text-zinc-300"
+                      className="leading-7 text-zinc-600 dark:text-zinc-300"
                     >
-                      <span aria-hidden="true" className="text-emerald-600">
-                        —
-                      </span>
-                      <span>{step}</span>
+                      {step}
                     </li>
                   ))}
                 </ul>

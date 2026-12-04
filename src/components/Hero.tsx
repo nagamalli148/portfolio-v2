@@ -1,6 +1,7 @@
-import { SplitFlapText } from "@/src/components/SplitFlapText";
+import { TextType } from "@/src/components/TextType";
 import { ProfileCard } from "@/src/components/ProfileCard";
 import { portfolioContent } from "@/src/content";
+import { ResumeDownloadLink } from "@/src/components/ResumeDownloadLink";
 
 export function Hero() {
   const { profile, heroActions, heroTags } = portfolioContent;
@@ -10,10 +11,6 @@ export function Hero() {
       aria-labelledby="hero-title"
       className="relative isolate overflow-hidden px-4 py-14 sm:px-6 sm:py-20 lg:px-8 lg:py-28"
     >
-      <div
-        aria-hidden="true"
-        className="hero-grid absolute inset-0 -z-20"
-      />
       <div
         aria-hidden="true"
         className="hero-glow hero-glow--left absolute -left-28 top-20 -z-10 h-72 w-72 rounded-full bg-emerald-300/20 blur-3xl dark:bg-emerald-500/10"
@@ -45,29 +42,35 @@ export function Hero() {
           <h1
             id="hero-title"
             aria-label={profile.tagline}
-            className="mt-5 max-w-2xl text-balance text-4xl font-semibold leading-[1.02] tracking-tight sm:text-5xl lg:text-6xl"
+            className="mt-5 min-h-[3.1em] max-w-2xl text-balance text-4xl font-semibold leading-[1.02] tracking-tight sm:text-5xl lg:min-h-[2.1em] lg:text-6xl"
           >
-            <SplitFlapText text={profile.tagline} />
+            <TextType text={profile.tagline} />
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-7 text-zinc-600 dark:text-zinc-300 sm:text-lg">
             {profile.intro}
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            {heroActions.map((action, index) => (
-              <a
-                key={action.label}
-                href={action.href}
-                download={index === 1 ? true : undefined}
-                className={
-                  index === 0
-                    ? "inline-flex min-h-11 items-center justify-center rounded-full bg-zinc-950 px-5 py-3 text-sm font-medium text-white hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-950 dark:bg-zinc-50 dark:text-zinc-950 dark:hover:bg-zinc-200 dark:focus-visible:outline-zinc-50"
-                    : "inline-flex min-h-11 items-center justify-center rounded-full border border-zinc-300 px-5 py-3 text-sm font-medium hover:border-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-950 dark:border-zinc-700 dark:hover:border-zinc-50 dark:focus-visible:outline-zinc-50"
-                }
-              >
-                {action.label}
-              </a>
-            ))}
+            {heroActions.map((action, index) => {
+              const className =
+                index === 0
+                  ? "inline-flex min-h-11 items-center justify-center rounded-full bg-zinc-950 px-5 py-3 text-sm font-medium text-white hover:bg-zinc-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-950 dark:bg-zinc-50 dark:text-zinc-950 dark:hover:bg-zinc-200 dark:focus-visible:outline-zinc-50"
+                  : "inline-flex min-h-11 items-center justify-center rounded-full border border-zinc-300 px-5 py-3 text-sm font-medium hover:border-zinc-950 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-950 dark:border-zinc-700 dark:hover:border-zinc-50 dark:focus-visible:outline-zinc-50";
+
+              return index === 1 ? (
+                <ResumeDownloadLink
+                  key={action.label}
+                  href={action.href}
+                  className={className}
+                >
+                  {action.label}
+                </ResumeDownloadLink>
+              ) : (
+                <a key={action.label} href={action.href} className={className}>
+                  {action.label}
+                </a>
+              );
+            })}
           </div>
 
         </div>
@@ -89,12 +92,8 @@ export function Hero() {
                 {heroTags.map((tag) => (
                   <li
                     key={`${copy}-${tag}`}
-                    className="inline-flex items-center gap-2 whitespace-nowrap rounded-full border border-zinc-200 bg-white px-4 py-2 text-sm text-zinc-700 shadow-sm shadow-zinc-950/[0.03] dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-300"
+                    className="inline-flex items-center whitespace-nowrap rounded-full border border-zinc-200 bg-white px-4 py-2 text-sm text-zinc-700 shadow-sm shadow-zinc-950/[0.03] dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-300"
                   >
-                    <span
-                      aria-hidden="true"
-                      className="h-1.5 w-1.5 rounded-full bg-emerald-500"
-                    />
                     {tag}
                   </li>
                 ))}

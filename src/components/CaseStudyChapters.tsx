@@ -60,7 +60,7 @@ export function CaseStudyChapters({ chapters }: CaseStudyChaptersProps) {
       className="case-chapters sticky top-0 z-40 border-y border-zinc-200/80 bg-white/90 backdrop-blur-xl dark:border-zinc-800/80 dark:bg-black/90"
     >
       <ol className="mx-auto flex max-w-6xl gap-2 overflow-x-auto px-4 py-2.5 sm:px-6 lg:px-8">
-        {chapters.map((chapter, index) => {
+        {chapters.map((chapter) => {
           const isActive = chapter.id === activeChapter;
 
           return (
@@ -74,16 +74,6 @@ export function CaseStudyChapters({ chapters }: CaseStudyChaptersProps) {
                     : "border-transparent text-zinc-600 hover:border-zinc-200 hover:bg-zinc-50 dark:text-zinc-400 dark:hover:border-zinc-800 dark:hover:bg-zinc-900"
                 }`}
               >
-                <span
-                  aria-hidden="true"
-                  className={`text-xs tabular-nums ${
-                    isActive
-                      ? "text-emerald-700 dark:text-emerald-300"
-                      : "text-zinc-400 dark:text-zinc-500"
-                  }`}
-                >
-                  {String(index + 1).padStart(2, "0")}
-                </span>
                 {chapter.label}
               </a>
             </li>

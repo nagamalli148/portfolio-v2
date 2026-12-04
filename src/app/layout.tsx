@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "NagaMalli — UX Designer",
-  description: "Portfolio of Naga Malleswari Chennamsetti, UX Designer.",
+  title: "NagaMalli, UI Engineer and UX Designer",
+  description:
+    "Portfolio of Naga Malleswari Chennamsetti, UI Engineer and UX Designer.",
 };
 
 export default function RootLayout({

@@ -86,7 +86,7 @@ export function CountUpMetric({
 
   return (
     <strong
-      aria-label={`${value} — ${label}`}
+      aria-label={`${value}, ${label}`}
       className={`block tabular-nums ${className}`}
     >
       <span ref={valueRef} aria-hidden="true">

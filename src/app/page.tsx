@@ -1,6 +1,8 @@
 import { Header } from "@/src/components/Header";
 import { Hero } from "@/src/components/Hero";
 import { Work } from "@/src/components/Work";
+import { Engineering } from "@/src/components/Engineering";
+import { LearningProject } from "@/src/components/LearningProject";
 import { About } from "@/src/components/About";
 import { Experience } from "@/src/components/Experience";
 import { Community } from "@/src/components/Community";
@@ -16,6 +18,12 @@ export default function Home() {
         <Hero />
         <ScrollReveal>
           <Work />
+        </ScrollReveal>
+        <ScrollReveal>
+          <Engineering />
+        </ScrollReveal>
+        <ScrollReveal>
+          <LearningProject />
         </ScrollReveal>
         <ScrollReveal>
           <About />

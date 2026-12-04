@@ -568,14 +568,6 @@ body {
   background: rgb(161 161 170 / 0.24);
 }
 
-.hero-grid {
-  background-image:
-    linear-gradient(to right, rgb(161 161 170 / 0.12) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(161 161 170 / 0.12) 1px, transparent 1px);
-  background-size: 28px 28px;
-  mask-image: linear-gradient(to bottom, black 10%, transparent 95%);
-}
-
 .skills-marquee {
   overflow: hidden;
 }
@@ -595,12 +587,6 @@ body {
   to {
     transform: translateX(-33.333333%);
   }
-}
-
-.dark .hero-grid {
-  background-image:
-    linear-gradient(to right, rgb(63 63 70 / 0.55) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(63 63 70 / 0.55) 1px, transparent 1px);
 }
 
 .spotlight-card {
@@ -658,32 +644,6 @@ body {
   transition: none;
 }
 
-.experience-timeline::after {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: -1px;
-  width: 2px;
-  background: linear-gradient(to bottom, #10b981, #8b5cf6);
-  content: "";
-  pointer-events: none;
-  transform: scaleY(0);
-  transform-origin: top;
-  transition: transform 900ms cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-.scroll-reveal[data-reveal-state="visible"] .experience-timeline::after {
-  transform: scaleY(1);
-}
-
-.experience-timeline__marker {
-  transition: transform 400ms cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-.scroll-reveal[data-reveal-state="visible"] .experience-timeline__marker {
-  transform: scale(1.15);
-}
-
 @media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
   .project-preview-tilt {
     transform: perspective(1000px) rotateX(var(--tilt-x))
@@ -709,20 +669,6 @@ body {
   .project-preview-tilt {
     transform: none;
     transition: none;
-  }
-
-  .experience-timeline::after {
-    transform: scaleY(1);
-    transition: none;
-  }
-
-  .experience-timeline__marker {
-    transform: none;
-    transition: none;
-  }
-
-  .scroll-reveal[data-reveal-state="visible"] .experience-timeline__marker {
-    transform: none;
   }
 
   .case-flow__number,
@@ -760,32 +706,23 @@ body {
     transform 500ms cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-.split-flap-word {
-  display: inline-block;
-  white-space: nowrap;
+.hero-typewriter {
+  white-space: normal;
 }
 
-.split-flap-character {
+.hero-typewriter__cursor {
   display: inline-block;
-  transform-origin: 50% 52%;
-  backface-visibility: hidden;
-  animation: split-flap-enter 680ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  width: 0.075em;
+  height: 0.82em;
+  margin-left: 0.08em;
+  background: #10b981;
+  vertical-align: -0.06em;
+  animation: hero-typewriter-blink 900ms steps(2, start) infinite;
 }
 
-@keyframes split-flap-enter {
-  from {
-    opacity: 0.35;
-    transform: perspective(420px) rotateX(-82deg) translateY(0.08em);
-  }
-
-  72% {
-    opacity: 1;
-    transform: perspective(420px) rotateX(8deg) translateY(-0.02em);
-  }
-
+@keyframes hero-typewriter-blink {
   to {
-    opacity: 1;
-    transform: perspective(420px) rotateX(0) translateY(0);
+    visibility: hidden;
   }
 }
 
@@ -814,8 +751,9 @@ body {
     transition: none;
   }
 
-  .split-flap-character {
+  .hero-typewriter__cursor {
     animation: none;
+    visibility: visible;
   }
 
   .split-text-word {

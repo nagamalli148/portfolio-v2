@@ -235,7 +235,7 @@ export function DepthCarousel({ items }: DepthCarouselProps) {
       </div>
 
       <p className="depth-carousel__hint">
-        Drag to explore · Use arrow keys or the controls
+        Drag to explore, or use arrow keys and controls.
       </p>
       <span
         className="sr-only"

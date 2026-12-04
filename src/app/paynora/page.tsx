@@ -3,7 +3,7 @@ import { CaseStudyPage } from "@/src/components/CaseStudyPage";
 import { portfolioContent } from "@/src/content";
 
 export const metadata: Metadata = {
-  title: "PayNora Case Study - Malli",
+  title: "PayNora Case Study, Malli",
   description:
     "How research and inclusive design shaped PayNora, a practice-first payments app concept for older adults.",
 };

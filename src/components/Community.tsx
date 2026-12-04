@@ -41,7 +41,7 @@ export function Community() {
           </div>
 
           <div className="divide-y divide-zinc-200 border-y border-zinc-200 dark:divide-zinc-800 dark:border-zinc-800">
-            {community.map((item, index) => (
+            {community.map((item) => (
               <SpotlightCard
                 key={`${item.name}-${item.timeframe}`}
                 className="group -mx-3 rounded-2xl px-3 transition-colors hover:bg-zinc-50 dark:hover:bg-zinc-900/50 sm:-mx-4 sm:px-4"
@@ -55,12 +55,6 @@ export function Community() {
                       <h3 className="text-xl font-semibold tracking-tight sm:text-2xl">
                         {item.name}
                       </h3>
-                      <span
-                        aria-hidden="true"
-                        className="mt-1 text-sm text-zinc-400 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-emerald-600 motion-reduce:transition-none dark:text-zinc-600 dark:group-hover:text-emerald-400"
-                      >
-                        0{index + 1}
-                      </span>
                     </div>
                     {item.role ? (
                       <p className="mt-2 text-sm font-medium text-emerald-700 dark:text-emerald-400">

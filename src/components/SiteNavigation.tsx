@@ -26,21 +26,47 @@ export function SiteNavigation({ items }: SiteNavigationProps) {
 
   const groups: NavigationGroup[] = [
     {
-      title: "Work",
-      description: "Selected projects and case studies",
-      links: items.filter((item) => item.href === "#work" || item.href === "#about"),
+      title: "Start with the work",
+      description: "Case studies, design approach, and a project I built.",
+      links: items
+        .filter((item) =>
+          ["#work", "#about", "#ai-project"].includes(item.href),
+        )
+        .map((item) => ({
+          ...item,
+          label:
+            item.href === "#work"
+              ? "Selected projects"
+              : item.href === "#about"
+                ? "How I approach design"
+                : "Learning project",
+        })),
     },
     {
-      title: "Journey",
-      description: "Experience, community, and craft",
+      title: "What shapes my work",
+      description: "My engineering experience, community work, and toolkit.",
       links: items.filter((item) =>
-        ["#leadership", "#experience", "#skills"].includes(item.href),
-      ),
+        ["#engineering", "#leadership", "#experience", "#skills"].includes(
+          item.href,
+        ),
+      ).map((item) => ({
+        ...item,
+        label:
+          item.href === "#engineering"
+            ? "How I build"
+            : item.href === "#leadership"
+              ? "Community work"
+              : item.href === "#experience"
+                ? "My experience"
+                : "Tools and strengths",
+      })),
     },
     {
-      title: "Connect",
-      description: "Start a conversation",
-      links: items.filter((item) => item.href === "#contact"),
+      title: "Let’s make something useful",
+      description: "Have a role, product, or idea in mind? Let’s talk.",
+      links: items
+        .filter((item) => item.href === "#contact")
+        .map((item) => ({ ...item, label: "Get in touch" })),
     },
   ].filter((group) => group.links.length > 0);
 
@@ -176,9 +202,7 @@ export function SiteNavigation({ items }: SiteNavigationProps) {
                         className="card-nav__link"
                       >
                         {item.label}
-                        <span aria-hidden="true">
-                          {isActive ? "•" : "↗"}
-                        </span>
+                        <span aria-hidden="true">↗</span>
                       </a>
                     </li>
                   );

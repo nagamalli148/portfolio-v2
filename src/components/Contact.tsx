@@ -1,5 +1,6 @@
 import { portfolioContent } from "@/src/content";
 import { CopyEmailButton } from "@/src/components/CopyEmailButton";
+import { ResumeDownloadLink } from "@/src/components/ResumeDownloadLink";
 
 export function Contact() {
   const { contact, links } = portfolioContent;
@@ -76,13 +77,12 @@ export function Contact() {
             </div>
 
             {links.resume ? (
-              <a
+              <ResumeDownloadLink
                 href={links.resume}
-                download
                 className="mt-7 inline-flex min-h-11 items-center justify-center rounded-full bg-white px-5 py-3 text-sm font-medium text-zinc-950 transition-colors hover:bg-emerald-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
               >
                 {contact.resumeLabel}
-              </a>
+              </ResumeDownloadLink>
             ) : null}
           </div>
         </div>

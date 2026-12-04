@@ -1,5 +1,6 @@
 import { portfolioContent } from "@/src/content";
 import { SiteNavigation } from "@/src/components/SiteNavigation";
+import { ResumeDownloadLink } from "@/src/components/ResumeDownloadLink";
 
 export function Header() {
   return (
@@ -11,20 +12,18 @@ export function Header() {
           aria-label="Back to top"
         >
           {portfolioContent.profile.logoName}
-          <span className="text-emerald-600">
-            {portfolioContent.profile.logoSuffix}
-          </span>
         </a>
 
         <SiteNavigation items={portfolioContent.navigation} />
 
-        <a
-          href={portfolioContent.links.resume}
-          download
-          className="shrink-0 rounded-full border border-zinc-300 px-3.5 py-2 text-sm font-medium transition-colors hover:border-zinc-950 hover:bg-zinc-950 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-950 dark:border-zinc-700 dark:hover:border-zinc-50 dark:hover:bg-zinc-50 dark:hover:text-zinc-950 dark:focus-visible:outline-zinc-50"
-        >
-          {portfolioContent.resumeLabel}
-        </a>
+        {portfolioContent.links.resume ? (
+          <ResumeDownloadLink
+            href={portfolioContent.links.resume}
+            className="shrink-0 rounded-full border border-zinc-300 px-3.5 py-2 text-sm font-medium transition-colors hover:border-zinc-950 hover:bg-zinc-950 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-zinc-950 dark:border-zinc-700 dark:hover:border-zinc-50 dark:hover:bg-zinc-50 dark:hover:text-zinc-950 dark:focus-visible:outline-zinc-50"
+          >
+            {portfolioContent.resumeLabel}
+          </ResumeDownloadLink>
+        ) : null}
       </div>
     </header>
   );

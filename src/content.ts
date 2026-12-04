@@ -23,6 +23,7 @@ export type Project = {
 };
 
 export type Experience = {
+  chapter: string;
   title: string;
   role: string;
   timeframe: string;
@@ -114,7 +115,6 @@ export type PortfolioContent = {
     tagline: string;
     intro: string;
     logoName: string;
-    logoSuffix: string;
     portrait: string;
     portraitAlt: string;
     portraitNote: string;
@@ -134,6 +134,28 @@ export type PortfolioContent = {
     title: string;
     caseStudyLabel: string;
   };
+  engineering: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    capabilities: {
+      title: string;
+      description: string;
+      tools: string[];
+    }[];
+    orientation: {
+      title: string;
+      description: string;
+    };
+  };
+  learningProject: {
+    eyebrow: string;
+    project: {
+      title: string;
+      description: string;
+      tools: string[];
+    };
+  };
   about: {
     eyebrow: string;
     title: string;
@@ -145,6 +167,7 @@ export type PortfolioContent = {
   journey: {
     eyebrow: string;
     title: string;
+    description: string;
   };
   experience: Experience[];
   communitySection: {
@@ -161,10 +184,14 @@ export type PortfolioContent = {
     educationLabel: string;
     understandLabel: string;
     shapeLabel: string;
-    makeLabel: string;
     understand: string[];
     shape: string[];
-    make: string[];
+    buildLabel: string;
+    build: string[];
+    deliverLabel: string;
+    deliver: string[];
+    toolsLabel: string;
+    tools: string[];
   };
   facts: Fact[];
   contact: {
@@ -190,19 +217,20 @@ export const portfolioContent: PortfolioContent = {
   profile: {
     name: "NagaMalli",
     fullName: "Naga Malleswari Chennamsetti",
-    role: "UX Designer",
-    tagline: "I turn real needs into clear experiences.",
+    role: "UI Engineer and UX Designer",
+    tagline: "I now bring an engineer's eye and a designer's care",
     intro:
-      "After five years building healthcare, fintech, and education software, I now bring an engineer's eye and a designer's care to the digital products people use every day.",
+      "Five years in software taught me how the pieces behind a screen fit together. Listening to users showed me where those systems can feel confusing or incomplete. Now I bring both perspectives to the work, making digital products clearer, more useful, and dependable.",
     logoName: "Malli",
-    logoSuffix: ".",
     portrait: "/images/profile/myphoto.jpg",
     portraitAlt: "Naga Malleswari smiling at a community event",
-    portraitNote: "curious by nature",
+    portraitNote: "Always curious",
   },
   navigation: [
     { label: "Work", href: "#work" },
     { label: "About", href: "#about" },
+    { label: "AI project", href: "#ai-project" },
+    { label: "Engineering", href: "#engineering" },
     { label: "Community", href: "#leadership" },
     { label: "Journey", href: "#experience" },
     { label: "Skills", href: "#skills" },
@@ -210,47 +238,120 @@ export const portfolioContent: PortfolioContent = {
   ],
   heroActions: [
     { label: "See the work", href: "#work" },
-    { label: "Download Resume", href: "/resume.pdf" },
+    { label: "Download Resume", href: "/nagamalli_resume.pdf" },
   ],
   resumeLabel: "Resume",
   heroTags: [
+    "Frontend Engineering",
+    "Vue.js & Nuxt.js",
+    "React",
+    "REST APIs",
     "Product Design",
     "UX Research",
     "Interaction Design",
-    "Human–AI Interaction Design",
-    "Conversational UX",
     "Prototyping",
     "Design Systems",
-    "Accessibility",
+    "AI-assisted Development",
   ],
   work: {
     eyebrow: "Selected work",
-    title: "Designing for the feeling underneath the problem",
+    title: "Ideas shaped by listening, made real through design.",
     caseStudyLabel: "View case study",
+  },
+  engineering: {
+    eyebrow: "Engineering and design",
+    title: "From the interface to the systems behind it",
+    description:
+      "Across healthcare and finance, I’ve built interfaces, connected APIs, and supported software in production. Seeing how the pieces fit together helps me shape experiences that work for people and the teams behind them.",
+    capabilities: [
+      {
+        title: "Frontend architecture",
+        description:
+          "Healthcare and finance projects gave me room to build with Vue, Nuxt, and React. In larger applications, Higher-Order Components and Pinia helped keep shared patterns and state consistent.",
+        tools: [
+          "Vue.js",
+          "Nuxt.js",
+          "React",
+          "Quasar",
+          "Tailwind CSS",
+          "Oracle ADF",
+          "JavaScript",
+          "Pinia",
+          "Reusable components",
+        ],
+      },
+      {
+        title: "APIs & workflow logic",
+        description:
+          "A screen is only part of the work. I’ve connected interfaces to REST APIs and databases, then built the logic behind clinical orders, staff schedules, invoice automation, and reports.",
+        tools: [
+          "Node.js",
+          "REST APIs",
+          "MySQL",
+          "Java / JDBC",
+          "SQL",
+          "SOA",
+          "MongoDB",
+          "Python",
+        ],
+      },
+      {
+        title: "Cloud, delivery & reliability",
+        description:
+          "From AWS Lambda services to Bitbucket Pipelines, I’ve supported software from development through production. When an issue appears, I work with product and QA to trace it and help put things right.",
+        tools: [
+          "AWS Lambda",
+          "Docker",
+          "Bitbucket Pipelines",
+          "Git",
+          "Jira",
+        ],
+      },
+    ],
+    orientation: {
+      title: "Design-aware engineering",
+      description:
+        "Conversations with clinicians, nurses, and people who aren’t technical have shown me where workflows become confusing. Their perspective helps guide the design and engineering choices behind the software.",
+    },
+  },
+  learningProject: {
+    eyebrow: "A project I built",
+    project: {
+      title: "Learning simulations for school students",
+      description:
+        "For government-school students, I built and deployed web simulations that make lessons interactive. That work has led me to explore a conversational learning assistant grounded in trusted learning materials.",
+      tools: [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Prompt engineering",
+        "AI-assisted development",
+      ],
+    },
   },
   about: {
     eyebrow: "Design practice",
-    title: "Research first. Make it feel human.",
+    title: "I start by listening.",
     description:
-      "I move between conversations, sketches, flows, and prototypes to find the clearest expression of a real need. My work spans healthcare, fintech, education, branding, and digital experiences, with care for the people who have to live with the outcome.",
+      "Before I sketch, I want to understand the person, the task, and what is getting in the way. That approach has travelled with me through healthcare, finance, education, and community projects, helping me make experiences easier to understand and use.",
     aside:
-      "From the first question to the final detail, I design for understanding.",
-    captions: ["start with a sketch", "design, in context", "make it matter"],
+      "I keep asking: does this make sense to the person using it?",
+    captions: ["sketching ideas", "working through a design", "making it together"],
   },
   projects: [
     {
       name: "PayNora",
       category: "Fintech",
       description:
-        "A payments app built for senior and cautious users - the people most likely to fear a wrong tap. Guided flows, voice-assisted confirmation, and a risk-free practice mode let them build real confidence before real money moves.",
+        "A payment app concept for older adults who worry about making a costly mistake. Guided steps and a practice mode let people try a payment before using real money.",
       bullets: [
-        "Addressed fraud anxiety and fear of mistakes head-on",
-        "Simplified navigation for low digital-confidence users",
-        "Practice-based learning before live transactions",
+        "Made the next step easier to find",
+        "Added a practice flow with no real money involved",
+        "Explored voice guidance and support for larger payments",
       ],
-      role: "UX Research + Product Design",
-      timeframe: "Two-month team project",
-      technologies: ["User Research", "UX Research", "Product Design", "Figma", "FigJam", "Prototyping"],
+      role: "UX research and product design",
+      timeframe: "",
+      technologies: ["User research", "Product design", "Figma", "FigJam", "Prototyping"],
       links: {
         caseStudy: "/paynora",
       },
@@ -267,15 +368,15 @@ export const portfolioContent: PortfolioContent = {
       name: "Headroom",
       category: "EdTech",
       description:
-        "A study companion for students preparing for competitive exams - designed around burnout, not around streaks. Soft colour, rounded components, and gentle feedback keep the pressure down while the momentum stays up.",
+        "A study companion for students preparing for competitive exams. It brings study tools and emotional support together, with a reset flow to help students pause after a setback and find their way back to studying.",
       bullets: [
-        "Designed for emotional pressure, not just productivity",
-        "A calm visual system: soft colour, rounded forms, clear hierarchy",
-        "Gentle feedback loops that support recovery, not guilt",
+        "Put study tools and emotional support in one place",
+        "Used softer colours and rounded shapes",
+        "Designed a reset flow for returning to study after a setback",
       ],
       role: "Lead UX",
-      timeframe: "8 weeks",
-      technologies: ["UX Research", "Visual Design", "Prototyping", "Usability Testing", "Design Systems"],
+      timeframe: "",
+      technologies: ["UX research", "Visual design", "Prototyping", "Usability testing", "Design systems"],
       links: {
         caseStudy: "/headroom",
       },
@@ -293,100 +394,135 @@ export const portfolioContent: PortfolioContent = {
     },
   ],
   journey: {
-    eyebrow: "The journey",
-    title: "A design practice grounded in how things get made",
+    eyebrow: "The path so far",
+    title: "Design taught me to see the details. Engineering taught me how they work.",
+    description:
+      "Before design lived on a screen, it lived in my notebook. I have always loved rangoli: collecting patterns I came across, saving them, drawing my own, and taking part in competitions. In college, the computer became a new canvas. As I explored digital tools, graphic design, and software development, I found I did not have to choose between creativity and technology. Since 2018, design has stayed beside my software career, and today I enjoy bringing the two together to create thoughtful experiences for people.",
   },
   experience: [
     {
+      chapter: "Design practice",
       title: "Independent Designer",
-      role: "UX Research, Visual Design & Digital Experiences",
-      timeframe: "2018 - Present",
+      role: "UX research, visual design and digital experiences",
+      timeframe: "2018 to present",
       description:
-        "Created branding, visual communication, campaign, and promotional designs for community, business, education, and digital initiatives.",
+        "Community groups, small businesses, and education projects were where I first shaped visual identities and communications. That work grew into research and prototyping to help teams make their digital experiences clearer.",
     },
     {
-      title: "Software development, Cognizant",
-      role: "Enterprise Financial Invoice Automation",
-      timeframe: "Mar 2021 - Jun 2024",
+      chapter: "Software in production",
+      title: "Cognizant Technology Solutions",
+      role: "Programmer Analyst / Associate Developer",
+      timeframe: "March 2021 to June 2024",
       description:
-        "Built enterprise automation and reporting solutions, developing the systems thinking and collaboration habits that now support my design work.",
+        "At Cognizant, I worked on an invoice and reporting platform for a global financial services client. I built Oracle ADF and React screens, Java automation, REST workflows, and SQL reports, while helping investigate production issues and onboard new developers.",
     },
     {
-      title: "Product interfaces, Monad Health",
-      role: "Elumina - EHR & Home Healthcare Platform",
-      timeframe: "Mar 2024 - Present",
+      chapter: "Healthcare workflows",
+      title: "Monad Health",
+      role: "Full Stack Developer, EHR Platform",
+      timeframe: "June 2024 to October 2026",
       description:
-        "Supporting the design of an EHR and home healthcare platform, refining Referrals, Orders, Scheduling, and Billing Denials workflows through research with clinicians, nurses, and non-technical users.",
+        "At Monad Health, I built Vue and Nuxt interfaces and Node.js APIs for a healthcare platform serving home health and other care services. I worked on referrals, orders, scheduling, and billing with clinicians, nurses, product, and QA, and supported shared components, clinical checks, AWS services, and production releases.",
     },
   ],
   communitySection: {
     eyebrow: "Beyond the screen",
-    title: "Design grows in community.",
+    title: "Some of my best lessons came from working with people.",
     description:
-      "Making, mentoring, and organising have shaped how I listen, collaborate, and bring people into the process.",
+      "Mentoring students, organising events, and working across different backgrounds taught me to listen before reaching for a solution. That habit still shapes how I work with teams and communities.",
     linkLabel: "See my design work",
   },
   community: [
     {
       name: "SwechaAP",
       role: "Community Organizer and Graphic Designer",
-      timeframe: "2017 - Present",
+      timeframe: "2017 to present",
       description:
-        "Mentored 30+ student teams through technical camps and community initiatives.",
+        "At technical camps and community events, I’ve mentored more than 30 student teams. I’ve also contributed Telugu localisation, graphic design, and talks at colleges across Andhra Pradesh.",
     },
     {
       name: "Global Shapers",
       role: "Design Lead",
-      timeframe: "2025 - Present",
+      timeframe: "2025 to present",
       description:
-        "creating organizational communication materials and collaborating with developers on the GSC website.",
+        "I create communications for the organisation and work with developers on the community website.",
     },
     {
       name: "Design For Change",
       role: "",
-      timeframe: "2025 - Present",
+      timeframe: "2025 to present",
       description:
-        "Participated in three design and innovation hackathons and received a Creative Finisher Award.",
+        "Three design and innovation hackathons brought new challenges and collaborators. I received the Creative Finisher Award.",
     },
   ],
   education: [
     {
       degree: "B.Tech, Electronics & Communication Engineering",
       institution: "KL University",
-      timeframe: "2017 - 2021",
+      timeframe: "2017 to 2021",
       scoreLabel: "CGPA",
       score: "9.16",
     },
   ],
   skills: {
-    eyebrow: "Design toolkit",
-    title: "The ways I turn questions into experiences",
+    eyebrow: "What I work with",
+    title: "How I research, design, and build",
     educationLabel: "Education",
-    understandLabel: "Understand",
-    shapeLabel: "Shape",
-    makeLabel: "Make",
+    understandLabel: "Listen and understand",
+    shapeLabel: "Shape the experience",
+    buildLabel: "Build the solution",
+    deliverLabel: "Ship and maintain",
+    toolsLabel: "Tools and collaboration",
     understand: [
       "User Interviews",
       "Research Synthesis",
       "Problem Framing",
-      "Design Thinking",
       "Usability Testing",
-      "Competitive Research",
+      "Workflow Mapping",
+      "Requirements Translation",
     ],
     shape: [
       "Interface Design",
-      "Human-AI Interaction Design",
-      "Conversational UX",
       "Information Architecture",
+      "User Flows",
+      "Wireframing",
       "Prototyping",
-      "Design Systems",
+      "Visual Design",
+      "Figma",
+      "Miro",
     ],
-    make: ["Figma", "FigJam", "Claude", "Relume", "Lovable", "Jira"],
+    build: [
+      "Vue.js",
+      "Nuxt.js",
+      "React",
+      "Quasar",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Node.js",
+      "REST APIs",
+      "MySQL",
+      "Java / JDBC",
+      "Pinia",
+      "Reusable Components",
+    ],
+    deliver: [
+      "AWS Lambda",
+      "Docker",
+      "Bitbucket Pipelines",
+      "Git",
+    ],
+    tools: [
+      "Jira",
+      "Claude Code",
+      "Cursor",
+      "GitHub Copilot",
+    ],
   },
   facts: [
     {
       value: "30+",
-      label: "student teams mentored on story telling, wireframing",
+      label: "student teams mentored in storytelling and wireframing",
     },
     {
       value: "3",
@@ -400,15 +536,15 @@ export const portfolioContent: PortfolioContent = {
   caseStudies: {
     paynora: {
       title: "PayNora",
-      category: "Fintech · Research + Product Design",
-      statement: "Making digital payments feel safer for older adults.",
+      category: "Fintech, UX research and product design",
+      statement: "Helping older adults feel more confident paying digitally.",
       intro:
-        "Over two months, our team designed a payment app concept to help older adults practise safely and pay with confidence.",
+        "Over two months, we explored how older adults could feel more at ease with digital payments through practice, clearer steps, and support that leaves them in control.",
       heroImage: "/images/paynora/paynora.png",
       heroImageAlt:
-        "PayNora mobile app concept showing a clear home screen and an option to practise payments",
+        "PayNora app concept with a home screen and an option to practise payments",
       heroCaption:
-        "Practice Mode lets people try the flow before using real money.",
+        "Practice Mode lets people try a payment without using real money.",
       overview: [
         {
           label: "Audience",
@@ -419,58 +555,49 @@ export const portfolioContent: PortfolioContent = {
           text: "A payment can feel hard to undo",
         },
         {
-          label: "Project",
-          text: "Two-month team project, from research to prototype",
-        },
-        {
           label: "Design anchors",
-          text: "Senior Mode · Practice · Caregiver control",
+          text: "Senior Mode, Practice, and caregiver control",
         },
       ],
       sections: [
         {
-          eyebrow: "01 · Research",
-          title:
-            "The hardest part wasn’t pressing Pay. It was trusting what happened next.",
+          eyebrow: "Research",
+          title: "The worry was not the tap. It was what might happen next.",
           paragraphs: [
-            "We paired secondary research with six interviews with adults aged 55–72 and observed payments at home and at a shop. The concern wasn’t just using the technology; it was making a mistake that felt hard to undo. People wanted reassurance without giving up independence.",
-            "How might we help older adults feel sure about a payment without taking away their independence?",
+            "We started with existing research, then spoke with six adults aged 55 to 72 and observed payments at home and in a shop. A mistake that felt hard to undo made people pause. They wanted reassurance, but they also wanted to stay in charge of their own payments.",
+            "How might we help people feel more certain about a payment while keeping them in control?",
           ],
         },
         {
-          eyebrow: "02 · Synthesis & ideation",
-          title:
-            "We began designing for confidence, not just fewer steps.",
+          eyebrow: "Synthesis and ideation",
+          title: "People wanted guidance without giving up control.",
           paragraphs: [
-            "People wanted to pay independently, but feared getting an important step wrong. We prioritized clearer choices and spacing, then developed Senior Mode and Practice Mode. Fraud alerts and caregiver support remained ideas to evaluate.",
-            "A supplier payment shouldn’t mean asking someone else to take over.",
-            "We designed around a shop owner paying a supplier—a familiar task she wanted to complete herself.",
-            "Safe practice, clear payment steps, and support for larger amounts.",
+            "People wanted to pay independently, but could be unsure about the next step. We made choices easier to scan and explored Senior Mode and Practice Mode. Fraud alerts and caregiver support remained ideas to research further.",
+            "We pictured a shop owner paying a supplier. It was a familiar task, and she wanted to complete it herself rather than hand it over to someone else.",
+            "That led to a concept with practice payments, clearer steps, and extra support for larger amounts.",
           ],
         },
         {
-          eyebrow: "03 · Visual direction",
-          title:
-            "We kept the interface calm and made important details easier to scan.",
+          eyebrow: "Visual direction",
+          title: "A payment should be easy to read before it is easy to send.",
           paragraphs: [
-            "We used blue for main actions, familiar status colours, readable type, and consistent spacing to keep screens clear without feeling clinical.",
-            "16px body text, clear type sizes, readable labels.",
+            "Blue marks the main actions, familiar colours show status, and consistent spacing helps people scan the screen. Body text is at least 16 pixels, with labels sized for comfortable reading.",
           ],
         },
         {
-          eyebrow: "04 · The experience",
-          title: "We built in a pause before money changed hands.",
+          eyebrow: "The experience",
+          title: "Before money moved, people had a moment to check.",
           paragraphs: [
-            "We also explored language support, voice assistance, trusted contacts, and fraud alerts; each needs further research.",
-            "Testing showed strong Easy Mode task success, alongside Practice Mode drop-off and misclicks on closely spaced controls.",
-            "Moderated prototype results, not live use. We increased spacing after the misclicks, but haven’t retested that change.",
+            "Language support, voice guidance, trusted contacts, and fraud alerts also came up. Each needs more research before it can become a design decision.",
+            "In moderated prototype sessions, most participants completed the Easy Mode task. Some left Practice Mode early, and controls placed too close together led to misclicks.",
+            "These results came from prototype tests, not everyday use. We widened the spacing afterwards, and still need to test that change.",
           ],
         },
         {
-          eyebrow: "05 · What’s next",
-          title: "Testing gave us a first read. There’s still more to learn.",
+          eyebrow: "What’s next",
+          title: "The next question is whether this works in everyday life.",
           paragraphs: [
-            "The prototype gave us an early read, not a picture of everyday use. Next, we’d test whether the changes help people pay independently.",
+            "The prototype gave us an early indication, not a picture of everyday use. Next, I’d test whether the changes help people make payments confidently on their own.",
           ],
         },
       ],
@@ -483,29 +610,29 @@ export const portfolioContent: PortfolioContent = {
       insights: [
         {
           title: "Mistakes felt hard to undo",
-          description: "Uncertainty made people pause before sending money.",
+          description: "People paused when they weren’t sure a payment was correct.",
         },
         {
           title: "Too many choices got in the way",
-          description: "People weren’t sure where to begin.",
+          description: "Some people had trouble choosing where to start.",
         },
         {
           title: "Help, without taking over",
-          description: "People wanted to handle everyday payments themselves.",
+          description: "People wanted support while staying in control.",
         },
       ],
       decisions: [
         {
           title: "Senior Mode",
-          description: "Fewer choices make the first action easier to find.",
+          description: "Fewer choices make the next step easier to spot.",
         },
         {
           title: "Practice Mode",
-          description: "Rehearse a payment before using real money.",
+          description: "Try a payment before using real money.",
         },
         {
           title: "Caregiver control",
-          description: "Extra support for larger payments; still needs testing.",
+          description: "Extra support for larger payments, still to be tested.",
         },
       ],
       palette: [
@@ -519,63 +646,63 @@ export const portfolioContent: PortfolioContent = {
       experienceSteps: [
         {
           title: "Home",
-          description: "Familiar actions first; Practice Mode easy to find.",
+          description: "Familiar actions first, with Practice Mode easy to find.",
         },
         {
           title: "Practice",
-          description: "A clear, no-money simulation.",
+          description: "A practice payment with no money involved.",
         },
         {
           title: "Payment",
-          description: "Recipient and amount easy to check.",
+          description: "Check the recipient and amount before paying.",
         },
         {
           title: "Safety check",
           description:
-            "Caregiver approval for larger payments; everyday payments stay independent.",
+            "Ask for approval on larger payments. Everyday payments stay independent.",
         },
         {
           title: "Confirmation",
-          description: "A clear result and next step.",
+          description: "Show whether the payment went through and what to do next.",
         },
       ],
       testMetrics: [
-        { value: "85.7%", label: "Completed the Easy Mode task" },
+        { value: "85.7%",         label: "completed the Easy Mode task" },
         {
           value: "66.7%",
-          label: "First-time users completed Practice Mode",
+          label: "of first-time users completed Practice Mode",
         },
         { value: "61.9%", label: "Misclicks on tightly spaced controls" },
         {
           value: "33.3%",
-          label: "Dropped off when the flow felt unfamiliar or risky",
+          label: "left when the flow felt unfamiliar or risky",
         },
       ],
       nextSteps: [
-        "Retest the wider spacing and measure whether misclicks go down.",
-        "See whether someone can practise once, then complete a payment independently.",
-        "Explore whether caregiver alerts, voice, or language support help without taking control away.",
+        "Test the wider spacing and check whether it reduces misclicks.",
+        "Find out whether people can practise, then make a payment on their own.",
+        "Learn whether caregiver alerts, voice, or language support help people stay in control.",
       ],
       gallery: [
         {
           src: "/images/paynora/paynora-prototype-senior.webp",
           alt:
             "PayNora Senior Mode home screen with large, clearly labelled payment actions and an entry to Practice Mode",
-          caption: "High-fidelity screen · Senior Mode home",
+          caption: "Senior Mode home screen",
           presentation: "phone",
         },
         {
           src: "/images/paynora/paynora-prototype-practice-detail.png",
           alt:
             "PayNora Practice and Learning screen with a no-real-money notice, practice session, and safety resources",
-          caption: "High-fidelity screen · Practice and learning",
+          caption: "Practice and learning screen",
           presentation: "phone",
         },
         {
           src: "/images/paynora/research-board.webp",
           alt:
             "PayNora FigJam research board with primary interviews, secondary research, and synthesis notes",
-          caption: "Interview and desk research, brought together",
+          caption: "Interview notes and background research",
           presentation: "wide",
         },
       ],
@@ -584,67 +711,71 @@ export const portfolioContent: PortfolioContent = {
     },
     headroom: {
       title: "Headroom",
-      category: "EdTech · Research + Product Design",
+      category: "EdTech, UX research and product design",
       statement:
-        "A study companion for exam pressure, shaped around how students actually study.",
+        "A study companion for students facing exam pressure.",
       intro:
-        "Over eight weeks, I led UX with our 10-person team—from student and parent research to an interactive prototype we tested together.",
+        "Over eight weeks, I led UX with a 10-person team. We spoke with students and parents, shaped the main flows, and tested an interactive prototype together.",
       heroImage: "/images/headroom/headroom.png",
       heroImageAlt:
         "Headroom study companion app shown on two smartphones",
-      heroCaption: "Study planning with support close at hand.",
+      heroCaption: "Study planning and support in one place.",
       overview: [
-        { label: "My role", text: "Lead UX" },
-        { label: "Team", text: "10 people" },
-        { label: "Timeline", text: "8 weeks" },
         {
-          label: "What we made",
-          text: "Research · UX · Prototype · Testing",
+          label: "Audience",
+          text: "Students preparing for competitive exams",
+        },
+        {
+          label: "Challenge",
+          text: "Exam pressure can make it hard to get back on track",
+        },
+        {
+          label: "Design anchors",
+          text: "Study planning, in-flow support, and Burnout Reset",
         },
       ],
       sections: [
         {
-          eyebrow: "01 · Research",
-          title: "Students needed more than another study plan.",
+          eyebrow: "Research",
+          title: "The pressure students described went beyond a full study schedule.",
           paragraphs: [
-            "We spoke with students and parents, reviewed existing research, and looked at study and wellbeing tools. It brought our focus to younger exam aspirants—and to the pressure that can build when they feel alone or fall behind.",
+            "We listened to students and parents, reviewed existing research, and looked at study and wellbeing apps. Their stories showed how pressure can build when students feel alone or fall behind.",
           ],
         },
         {
-          eyebrow: "02 · Synthesis & ideation",
-          title: "We chose a study companion, with support built in.",
+          eyebrow: "Synthesis and ideation",
+          title: "Support needed to sit alongside studying, not replace it.",
           paragraphs: [
-            "Arjun brings together patterns we heard: a disciplined student looking for private, practical support—not another pep talk.",
-            "A way to reset and return to studying without guilt.",
-            "We grouped ideas around How Might We questions and chose to bring everyday study tools and emotional support into the same experience.",
+            "Arjun brings together patterns from our research. He wants private, practical support that helps him return to studying.",
+            "We wanted students to be able to pause and begin again without feeling guilty.",
+            "How Might We questions helped us sort our ideas and bring everyday study tools together with emotional support.",
           ],
         },
         {
-          eyebrow: "03 · Visual direction",
-          title: "We wanted Headroom to feel calm, not clinical.",
+          eyebrow: "Visual direction",
+          title: "A softer visual language for difficult study days.",
           paragraphs: [
-            "We called the visual direction Glass Sanctuary: soft gradients, frosted cards, rounded shapes, and coral actions to make a high-pressure product feel gentler.",
-            "Product type: Nohemi for display · Satoshi for utility",
-            "Brand mark: The Floating Dot: a small pause above the pressure.",
+            "Soft gradients, frosted cards, rounded shapes, and coral buttons helped the screens feel less formal.",
+            "Nohemi gives the headings their character, while Satoshi keeps interface text clear.",
+            "A floating dot became the defining detail of the logo.",
           ],
         },
         {
-          eyebrow: "04 · Prototype & test",
-          title:
-            "We took five key flows from wireframes to a working prototype.",
+          eyebrow: "Prototype and test",
+          title: "Five flows turned the idea into something people could try.",
           paragraphs: [
-            "We connected five flows in Figma, then built an HTML prototype to try Ask AI and Buddy conversations. We refined the AI prompts over seven rounds.",
-            "These are prototype task results, not long-term outcomes. Onboarding received an ease rating of 3.5/5.",
+            "We connected five flows in Figma and built an HTML prototype for the Ask AI and Buddy conversations. The AI prompts went through seven rounds of revision.",
+            "These results are from prototype tasks, not long-term use. Participants rated onboarding 3.5 out of 5 for ease.",
           ],
         },
         {
-          eyebrow: "05 · What we learned",
-          title: "What worked, what changed, and what I’d test next.",
+          eyebrow: "What we learned",
+          title: "Testing showed us where a second attempt was needed.",
           paragraphs: [
-            "We turned student research into a study-first idea and tested its key flows.",
-            "Testing showed us where people got stuck. We made those steps clearer.",
-            "We’d test Buddy, Vent, and Tracker in students’ everyday routines.",
-            "My biggest takeaway: test assumptions early, then decide what to change with the team—not from guesswork.",
+            "Research helped us keep studying at the centre of the product. Testing the main flows showed us where the experience lost people.",
+            "When participants got stuck, we revised the steps that caused confusion.",
+            "Next, I’d learn how Buddy, Vent, and Tracker fit into students’ everyday routines.",
+            "The process reinforced the value of testing ideas early, then making changes with the team based on what we observed.",
           ],
         },
       ],
@@ -665,35 +796,35 @@ export const portfolioContent: PortfolioContent = {
       insights: [
         {
           title: "Hard moments came late",
-          description: "Students often faced them on their own.",
+          description: "Students often dealt with pressure on their own.",
         },
         {
           title: "Scores were hard to sit with",
           description:
-            "Comparisons could arrive before students had time to process.",
+            "Comparisons could show up before students had time to process a result.",
         },
         {
           title: "One missed day could derail the plan",
-          description: "A strict schedule made it harder to start again.",
+          description: "A strict schedule made it difficult to get back on track.",
         },
         {
           title: "Study support felt easier to approach",
           description:
-            "Students preferred it to a mental-health label.",
+            "Students found study support easier to approach than a mental health label.",
         },
       ],
       decisions: [
         {
           title: "Study tools",
-          description: "Planner · Study mode · Tracker",
+          description: "Planner, Study Mode, and Tracker",
         },
         {
           title: "Support in the flow",
-          description: "Ask AI · Buddy · Vent · Burnout Reset",
+          description: "Ask AI, Buddy, Vent, and Burnout Reset",
         },
         {
           title: "A clear safeguard",
-          description: "Emergency support always free",
+          description: "Emergency support stays free.",
         },
       ],
       palette: [
@@ -757,27 +888,27 @@ export const portfolioContent: PortfolioContent = {
           presentation: "phone",
         },
       ],
-      galleryTitle: "Burnout Reset · Prototype screens",
+      galleryTitle: "Burnout Reset prototype screens",
       galleryTone: "lilac",
     },
   },
   contact: {
-    eyebrow: "A quiet open channel",
-    title: "Bring me the question behind the brief.",
-    subtitle: "Open to remote, onsite roles and thoughtful collaborations.",
-    question: "What would you like to explore?",
-    productTitle: "A product worth making",
-    productDescription: "Start a private email",
-    collaborationTitle: "A thoughtful collaboration",
+    eyebrow: "Get in touch",
+    title: "Have a role or project in mind?",
+    subtitle: "I’m open to remote or onsite roles and to working on useful products with good people.",
+    question: "Choose how you’d like to connect.",
+    productTitle: "Send me an email",
+    productDescription: "Tell me a little about what you have in mind.",
+    collaborationTitle: "Connect on LinkedIn",
     collaborationDescription: "Find me on LinkedIn",
     resumeLabel: "Download Resume",
-    copyright: "© 2026 Naga Malleswari Chennamsetti · made with curiosity",
+    copyright: "© 2026 Naga Malleswari Chennamsetti",
   },
   links: {
     linkedin: "https://www.linkedin.com/in/nagamalleswarichennamsetti/",
     github: undefined,
     email: "ch.nagamalli148@gmail.com",
-    resume: "/resume.pdf",
+    resume: "/nagamalli_resume.pdf",
     portfolio: "https://nagamalli.crevado.com/for-clients",
   },
 };

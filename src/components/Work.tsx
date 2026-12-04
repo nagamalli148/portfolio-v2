@@ -50,10 +50,13 @@ export function Work() {
                   </div>
 
                   <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-12">
-                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-zinc-500 dark:text-zinc-400">
-                      <span>{project.category}</span>
-                      <span aria-hidden="true">·</span>
-                      <span>{project.role}</span>
+                    <div className="space-y-1 text-sm">
+                      <p className="font-medium text-zinc-500 dark:text-zinc-400">
+                        {project.category}
+                      </p>
+                      <p className="text-zinc-600 dark:text-zinc-300">
+                        {project.role}
+                      </p>
                     </div>
                     {project.timeframe ? (
                       <p className="mt-2 text-sm text-zinc-500 dark:text-zinc-400">
@@ -84,11 +87,10 @@ export function Work() {
                     ) : null}
 
                     {project.bullets.length > 0 ? (
-                      <ul className="mt-5 space-y-2 text-zinc-600 dark:text-zinc-300">
+                      <ul className="mt-5 space-y-2 border-l border-emerald-500/60 pl-4 text-zinc-600 dark:text-zinc-300">
                         {project.bullets.map((bullet) => (
-                          <li key={bullet} className="flex gap-2">
-                            <span aria-hidden="true">—</span>
-                            <span>{bullet}</span>
+                          <li key={bullet}>
+                            {bullet}
                           </li>
                         ))}
                       </ul>

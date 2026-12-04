@@ -20,35 +20,44 @@ export function Experience() {
         >
           {journey.title}
         </h2>
+        <p className="mt-5 max-w-3xl leading-7 text-zinc-600 dark:text-zinc-300">
+          {journey.description}
+        </p>
 
-        <ol className="experience-timeline relative mt-12 border-l border-zinc-200 pl-6 dark:border-zinc-800 sm:mt-16 sm:pl-8">
+        <ol
+          aria-label="Career journey from independent design through Cognizant and Monad Health"
+          className="relative mt-12 grid list-none gap-5 p-0 before:absolute before:bottom-8 before:left-[0.375rem] before:top-2 before:w-px before:bg-zinc-300 dark:before:bg-zinc-700 sm:mt-16 lg:grid-cols-3 lg:before:bottom-auto lg:before:left-[16.666%] lg:before:right-[16.666%] lg:before:top-2 lg:before:h-px lg:before:w-auto"
+        >
           {experience.map((item) => (
             <li
               key={`${item.title}-${item.timeframe}`}
-              className="relative pb-10 last:pb-0 sm:pb-12"
+              className="relative min-w-0 pl-8 lg:pl-0 lg:pt-8"
             >
               <span
                 aria-hidden="true"
-                className="experience-timeline__marker absolute -left-[1.65rem] top-1 h-3 w-3 rounded-full border-2 border-white bg-emerald-500 sm:-left-[2.65rem] dark:border-black"
+                className="absolute left-0 top-0 z-10 h-3 w-3 rounded-full border-2 border-emerald-600 bg-white ring-4 ring-white dark:border-emerald-400 dark:bg-zinc-950 dark:ring-zinc-950 lg:left-1/2 lg:-translate-x-1/2"
               />
-              <article className="grid gap-3 border-b border-zinc-200 pb-10 dark:border-zinc-800 sm:grid-cols-[0.45fr_0.55fr] sm:gap-8 sm:pb-12">
-                <div>
-                  <p className="text-sm font-medium text-zinc-500 dark:text-zinc-400">
+              <SpotlightCard className="h-full rounded-[1.5rem] border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-950 sm:p-7">
+                <article className="flex h-full min-h-72 flex-col">
+                  <p className="text-sm font-medium text-emerald-700 dark:text-emerald-400">
+                    {item.chapter}
+                  </p>
+                  <p className="mt-5 text-sm text-zinc-500 dark:text-zinc-400">
                     {item.timeframe}
                   </p>
-                  <h3 className="mt-3 text-xl font-semibold tracking-tight sm:text-2xl">
+                  <h3 className="mt-2 text-xl font-semibold tracking-tight sm:text-2xl">
                     {item.title}
                   </h3>
                   {item.role ? (
-                    <p className="mt-2 text-sm font-medium text-emerald-700 dark:text-emerald-400">
+                    <p className="mt-2 text-sm font-medium text-zinc-700 dark:text-zinc-300">
                       {item.role}
                     </p>
                   ) : null}
-                </div>
-                <p className="leading-7 text-zinc-600 dark:text-zinc-300">
-                  {item.description}
-                </p>
-              </article>
+                  <p className="mt-5 flex-1 leading-7 text-zinc-600 dark:text-zinc-300">
+                    {item.description}
+                  </p>
+                </article>
+              </SpotlightCard>
             </li>
           ))}
         </ol>
@@ -66,7 +75,7 @@ export function Experience() {
                 {item.degree}
               </h3>
               <p className="mt-2 text-zinc-600 dark:text-zinc-300">
-                {item.institution} · {item.timeframe}
+                {item.institution}, {item.timeframe}
               </p>
             </div>
             <div className="sm:text-right">
@@ -93,11 +102,13 @@ export function Experience() {
             {skills.title}
           </h2>
 
-          <div className="mt-10 grid gap-4 md:grid-cols-3">
+          <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {[
               { title: skills.understandLabel, items: skills.understand },
               { title: skills.shapeLabel, items: skills.shape },
-              { title: skills.makeLabel, items: skills.make },
+              { title: skills.buildLabel, items: skills.build },
+              { title: skills.deliverLabel, items: skills.deliver },
+              { title: skills.toolsLabel, items: skills.tools },
             ].map((group) => (
               <SpotlightCard
                 key={group.title}
