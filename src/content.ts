@@ -222,7 +222,7 @@ export const portfolioContent: PortfolioContent = {
     intro:
       "Five years in software taught me how the pieces behind a screen fit together. Listening to users showed me where those systems can feel confusing or incomplete. Now I bring both perspectives to the work, making digital products clearer, more useful, and dependable.",
     logoName: "Malli",
-    portrait: "/images/profile/myphoto.jpg",
+    portrait: "/images/profile/myphoto.webp",
     portraitAlt: "Naga Malleswari smiling at a community event",
     portraitNote: "Always curious",
   },
