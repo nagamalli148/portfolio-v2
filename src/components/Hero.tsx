@@ -32,13 +32,13 @@ export function Hero() {
         </div>
 
         <div className="md:order-1">
-          <p className="text-lg font-semibold tracking-tight text-zinc-800 dark:text-zinc-200">
+          {/* <p className="text-lg font-semibold tracking-tight text-zinc-800 dark:text-zinc-200">
             {profile.name}
           </p>
           <p className="mt-2 flex items-center gap-2 text-sm font-medium uppercase tracking-[0.18em] text-zinc-500 dark:text-zinc-400">
             <span className="h-px w-8 bg-emerald-500" aria-hidden="true" />
             {profile.role}
-          </p>
+          </p> */}
           <h1
             id="hero-title"
             aria-label={profile.tagline}
